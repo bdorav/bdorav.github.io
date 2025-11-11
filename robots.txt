@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://bdorav.github.io/bdorav/sitemap.txt
